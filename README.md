@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # M.P Coconut Business (React + Django)
 
 ## Backend (terminal 1)
@@ -18,3 +19,6 @@
 Site: http://localhost:5173  |  Orders: http://127.0.0.1:8000/admin
 
 Before going live: set SECRET_KEY, DEBUG=0 and ALLOWED_HOSTS.
+=======
+# MP_Traders_Website
+>>>>>>> c0544bbd07977c596930c2fb7200e2ec727f0346
